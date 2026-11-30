@@ -118,7 +118,7 @@
         "url": "https://www.youtube.com/watch?v=_KtO6nNeeEQ",
         "title": "ASPAS É IMPARÁVEL DE JETT"
       },
-      "discoveredAt": "2026-11-29T07:56:50.136943+00:00",
+      "discoveredAt": "2026-11-30T08:58:24.255719+00:00",
       "discoveredVods": [
         {
           "url": "https://www.youtube.com/watch?v=N0Ted78Ysu0",
@@ -126,10 +126,10 @@
           "platform": "YouTube"
         }
       ],
-      "lastScanFinishedAt": "2026-11-29T07:57:04.325614+00:00",
+      "lastScanFinishedAt": "2026-11-30T08:58:36.826974+00:00",
       "lastAutomaticRun": {
         "status": "error",
-        "finishedAt": "2026-11-29T07:57:04.325614+00:00",
+        "finishedAt": "2026-11-30T08:58:36.826974+00:00",
         "videosFound": 1,
         "videosExamined": 1
       }
@@ -173,5 +173,5 @@
       }
     }
   },
-  "lastAutomaticPublishAt": "2026-11-29T20:52:46.073076+00:00"
+  "lastAutomaticPublishAt": "2026-11-30T08:58:36.826974+00:00"
 }
