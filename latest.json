@@ -4,7 +4,7 @@
     "TenZ": {
       "checkedAt": null,
       "vod": {
-        "url": "https://www.youtube.com/watch?v=C3bYM9WDPNA",
+        "url": "https://www.youtube.com/watch?v=3ig85CX9WxE",
         "title": "T1 TENZ",
         "publishedAt": null
       },
@@ -34,18 +34,18 @@
         "source": "https://vodarchive.com/vods/tenz",
         "skinVerified": false
       },
-      "discoveredAt": "2026-11-24T00:32:21.450437+00:00",
+      "discoveredAt": "2026-12-01T03:07:58.239313+00:00",
       "discoveredVods": [
         {
-          "url": "https://www.youtube.com/watch?v=C3bYM9WDPNA",
+          "url": "https://www.youtube.com/watch?v=3ig85CX9WxE",
           "title": "T1 TENZ",
           "platform": "YouTube"
         }
       ],
-      "lastScanFinishedAt": "2026-11-24T00:37:18.562671+00:00",
+      "lastScanFinishedAt": "2026-12-01T03:08:22.679462+00:00",
       "lastAutomaticRun": {
         "status": "error",
-        "finishedAt": "2026-11-24T00:37:18.562671+00:00",
+        "finishedAt": "2026-12-01T03:08:22.679462+00:00",
         "videosFound": 1,
         "videosExamined": 1
       }
@@ -173,5 +173,5 @@
       }
     }
   },
-  "lastAutomaticPublishAt": "2026-11-30T08:58:36.826974+00:00"
+  "lastAutomaticPublishAt": "2026-12-01T03:08:22.679462+00:00"
 }
