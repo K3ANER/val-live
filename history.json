@@ -1,6 +1,28 @@
 [
   {
     "player": "TenZ",
+    "url": "https://www.youtube.com/watch?v=9V4z6fJxpfU",
+    "title": "T1 TENZ - chill stream today",
+    "scanned_at": "2026-12-02T03:31:08.496851+00:00",
+    "status": "error",
+    "candidates": [],
+    "collection_seen": false,
+    "valorant_seen": false,
+    "frames_sampled": 0,
+    "skipped_non_valorant_segments": 0,
+    "analysis_mode": "fast_valorant_only",
+    "probe_interval_seconds": 24,
+    "detail_interval_seconds": 4,
+    "errors": [
+      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable, android:unavailable)",
+      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable)",
+      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable)",
+      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable)",
+      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable)"
+    ]
+  },
+  {
+    "player": "TenZ",
     "url": "https://www.youtube.com/watch?v=3ig85CX9WxE",
     "title": "T1 TENZ",
     "scanned_at": "2026-12-01T03:08:00.069416+00:00",
@@ -1593,28 +1615,6 @@
     "detail_interval_seconds": 4,
     "errors": [
       "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable, android:unavailable)",
-      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable)"
-    ]
-  },
-  {
-    "player": "t3xture",
-    "url": "https://www.youtube.com/watch?v=ncLFtjkW9k8",
-    "title": "마스크 뒤에 숨겨진 광대",
-    "scanned_at": "2026-10-22T13:25:29.863175+00:00",
-    "status": "error",
-    "candidates": [],
-    "collection_seen": false,
-    "valorant_seen": false,
-    "frames_sampled": 0,
-    "skipped_non_valorant_segments": 0,
-    "analysis_mode": "fast_valorant_only",
-    "probe_interval_seconds": 24,
-    "detail_interval_seconds": 4,
-    "errors": [
-      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable, android:unavailable)",
-      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable)",
-      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable)",
-      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable)",
       "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable)"
     ]
   }

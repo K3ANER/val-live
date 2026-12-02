@@ -4,8 +4,8 @@
     "TenZ": {
       "checkedAt": null,
       "vod": {
-        "url": "https://www.youtube.com/watch?v=3ig85CX9WxE",
-        "title": "T1 TENZ",
+        "url": "https://www.youtube.com/watch?v=9V4z6fJxpfU",
+        "title": "T1 TENZ - chill stream today",
         "publishedAt": null
       },
       "weapons": {},
@@ -34,18 +34,18 @@
         "source": "https://vodarchive.com/vods/tenz",
         "skinVerified": false
       },
-      "discoveredAt": "2026-12-01T03:07:58.239313+00:00",
+      "discoveredAt": "2026-12-02T03:31:07.189487+00:00",
       "discoveredVods": [
         {
-          "url": "https://www.youtube.com/watch?v=3ig85CX9WxE",
-          "title": "T1 TENZ",
+          "url": "https://www.youtube.com/watch?v=9V4z6fJxpfU",
+          "title": "T1 TENZ - chill stream today",
           "platform": "YouTube"
         }
       ],
-      "lastScanFinishedAt": "2026-12-01T03:08:22.679462+00:00",
+      "lastScanFinishedAt": "2026-12-02T03:31:30.330116+00:00",
       "lastAutomaticRun": {
         "status": "error",
-        "finishedAt": "2026-12-01T03:08:22.679462+00:00",
+        "finishedAt": "2026-12-02T03:31:30.330116+00:00",
         "videosFound": 1,
         "videosExamined": 1
       }
@@ -173,5 +173,5 @@
       }
     }
   },
-  "lastAutomaticPublishAt": "2026-12-01T03:08:22.679462+00:00"
+  "lastAutomaticPublishAt": "2026-12-02T03:31:30.330116+00:00"
 }
