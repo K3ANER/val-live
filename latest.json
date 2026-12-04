@@ -137,8 +137,8 @@
     "something": {
       "checkedAt": null,
       "vod": {
-        "url": "https://www.youtube.com/watch?v=bvB-tVvOEJc",
-        "title": "GEARING UP!! - PRX something [EU] #MatchMVP",
+        "url": "https://www.youtube.com/watch?v=AzXZDYK7kmI",
+        "title": "HE'S DONE HIS PART - PRX something [APAC] #MatchMVP",
         "publishedAt": null
       },
       "weapons": {},
@@ -156,22 +156,22 @@
         "status": "error",
         "message": "공개 다시보기 접근 또는 영상 해석 실패"
       },
-      "discoveredAt": "2026-11-29T20:52:36.118489+00:00",
+      "discoveredAt": "2026-12-04T21:11:12.939716+00:00",
       "discoveredVods": [
         {
-          "url": "https://www.youtube.com/watch?v=bvB-tVvOEJc",
-          "title": "GEARING UP!! - PRX something [EU] #MatchMVP",
+          "url": "https://www.youtube.com/watch?v=AzXZDYK7kmI",
+          "title": "HE'S DONE HIS PART - PRX something [APAC] #MatchMVP",
           "platform": "YouTube"
         }
       ],
-      "lastScanFinishedAt": "2026-11-29T20:52:46.073076+00:00",
+      "lastScanFinishedAt": "2026-12-04T21:11:24.366697+00:00",
       "lastAutomaticRun": {
         "status": "error",
-        "finishedAt": "2026-11-29T20:52:46.073076+00:00",
+        "finishedAt": "2026-12-04T21:11:24.366697+00:00",
         "videosFound": 1,
         "videosExamined": 1
       }
     }
   },
-  "lastAutomaticPublishAt": "2026-12-04T08:08:35.372322+00:00"
+  "lastAutomaticPublishAt": "2026-12-04T21:11:24.366697+00:00"
 }
