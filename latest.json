@@ -95,8 +95,8 @@
     "aspas": {
       "checkedAt": null,
       "vod": {
-        "url": "https://www.youtube.com/watch?v=N0Ted78Ysu0",
-        "title": "@aspaszin socials | 🌪️🌪️🌪️🌪️ |",
+        "url": "https://www.youtube.com/watch?v=YrKn96TPoaM",
+        "title": "FUT aspas  | JOGANDO RANKEDS NO BRASIL!!!  |  @aspaszin socials",
         "publishedAt": null
       },
       "weapons": {},
@@ -111,27 +111,27 @@
         }
       ],
       "sourceCheck": {
-        "status": "already_checked",
-        "message": "새로운 공개 다시보기 없음 · 이전 검증 결과 유지"
+        "status": "error",
+        "message": "공개 다시보기 접근 또는 영상 해석 실패"
       },
       "candidateVideo": {
         "url": "https://www.youtube.com/watch?v=_KtO6nNeeEQ",
         "title": "ASPAS É IMPARÁVEL DE JETT"
       },
-      "discoveredAt": "2026-12-04T08:08:34.708390+00:00",
+      "discoveredAt": "2026-12-05T08:25:12.579141+00:00",
       "discoveredVods": [
         {
-          "url": "https://www.youtube.com/watch?v=N0Ted78Ysu0",
-          "title": "@aspaszin socials | 🌪️🌪️🌪️🌪️ |",
+          "url": "https://www.youtube.com/watch?v=YrKn96TPoaM",
+          "title": "FUT aspas  | JOGANDO RANKEDS NO BRASIL!!!  |  @aspaszin socials",
           "platform": "YouTube"
         }
       ],
-      "lastScanFinishedAt": "2026-12-04T08:08:35.372322+00:00",
+      "lastScanFinishedAt": "2026-12-05T08:25:24.638094+00:00",
       "lastAutomaticRun": {
-        "status": "no_new_vod",
-        "finishedAt": "2026-12-04T08:08:35.372322+00:00",
+        "status": "error",
+        "finishedAt": "2026-12-05T08:25:24.638094+00:00",
         "videosFound": 1,
-        "videosExamined": 0
+        "videosExamined": 1
       }
     },
     "something": {
@@ -173,5 +173,5 @@
       }
     }
   },
-  "lastAutomaticPublishAt": "2026-12-04T21:11:24.366697+00:00"
+  "lastAutomaticPublishAt": "2026-12-05T08:25:24.638094+00:00"
 }
