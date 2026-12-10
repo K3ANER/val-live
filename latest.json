@@ -34,7 +34,7 @@
         "source": "https://vodarchive.com/vods/tenz",
         "skinVerified": false
       },
-      "discoveredAt": "2026-12-08T02:33:30.864710+00:00",
+      "discoveredAt": "2026-12-10T03:36:59.339770+00:00",
       "discoveredVods": [
         {
           "url": "https://www.youtube.com/watch?v=9V4z6fJxpfU",
@@ -42,10 +42,10 @@
           "platform": "YouTube"
         }
       ],
-      "lastScanFinishedAt": "2026-12-08T02:33:56.021791+00:00",
+      "lastScanFinishedAt": "2026-12-10T03:37:23.901696+00:00",
       "lastAutomaticRun": {
         "status": "error",
-        "finishedAt": "2026-12-08T02:33:56.021791+00:00",
+        "finishedAt": "2026-12-10T03:37:23.901696+00:00",
         "videosFound": 1,
         "videosExamined": 1
       }
@@ -173,5 +173,5 @@
       }
     }
   },
-  "lastAutomaticPublishAt": "2026-12-09T11:58:14.073270+00:00"
+  "lastAutomaticPublishAt": "2026-12-10T03:37:23.901696+00:00"
 }
