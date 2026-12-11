@@ -76,7 +76,7 @@
         "url": "https://www.youtube.com/watch?v=ZhuepqaKCos",
         "title": "2026 챔피언스 스킨 리뷰"
       },
-      "discoveredAt": "2026-11-07T13:32:27.855496+00:00",
+      "discoveredAt": "2026-12-11T15:45:14.898594+00:00",
       "discoveredVods": [
         {
           "url": "https://www.youtube.com/watch?v=ncLFtjkW9k8",
@@ -84,10 +84,10 @@
           "platform": "YouTube"
         }
       ],
-      "lastScanFinishedAt": "2026-11-07T13:32:50.049089+00:00",
+      "lastScanFinishedAt": "2026-12-11T15:45:39.545801+00:00",
       "lastAutomaticRun": {
         "status": "error",
-        "finishedAt": "2026-11-07T13:32:50.049089+00:00",
+        "finishedAt": "2026-12-11T15:45:39.545801+00:00",
         "videosFound": 1,
         "videosExamined": 1
       }
@@ -173,5 +173,5 @@
       }
     }
   },
-  "lastAutomaticPublishAt": "2026-12-10T23:30:54.985133+00:00"
+  "lastAutomaticPublishAt": "2026-12-11T15:45:39.545801+00:00"
 }
