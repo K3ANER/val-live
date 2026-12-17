@@ -156,7 +156,7 @@
         "status": "error",
         "message": "공개 다시보기 접근 또는 영상 해석 실패"
       },
-      "discoveredAt": "2026-12-16T21:23:07.274623+00:00",
+      "discoveredAt": "2026-12-17T22:27:50.226838+00:00",
       "discoveredVods": [
         {
           "url": "https://www.youtube.com/watch?v=jXzIo33hkcg",
@@ -164,14 +164,14 @@
           "platform": "YouTube"
         }
       ],
-      "lastScanFinishedAt": "2026-12-16T21:23:18.714925+00:00",
+      "lastScanFinishedAt": "2026-12-17T22:28:00.167785+00:00",
       "lastAutomaticRun": {
         "status": "error",
-        "finishedAt": "2026-12-16T21:23:18.714925+00:00",
+        "finishedAt": "2026-12-17T22:28:00.167785+00:00",
         "videosFound": 1,
         "videosExamined": 1
       }
     }
   },
-  "lastAutomaticPublishAt": "2026-12-17T13:46:18.218848+00:00"
+  "lastAutomaticPublishAt": "2026-12-17T22:28:00.167785+00:00"
 }
