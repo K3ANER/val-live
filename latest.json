@@ -137,8 +137,8 @@
     "something": {
       "checkedAt": null,
       "vod": {
-        "url": "https://www.youtube.com/watch?v=4Kp4OL04gxI",
-        "title": "PRX Primmie & PRX Something FINALLY Duo in APAC Ranked!",
+        "url": "https://www.youtube.com/watch?v=fQ-5X-e5TAU",
+        "title": "14 MINUTES OF SOMETHING'S INSANE AIM! - PRX something [APAC]",
         "publishedAt": null
       },
       "weapons": {},
@@ -156,22 +156,22 @@
         "status": "error",
         "message": "공개 다시보기 접근 또는 영상 해석 실패"
       },
-      "discoveredAt": "2026-12-18T22:25:31.335878+00:00",
+      "discoveredAt": "2026-12-19T21:40:35.346859+00:00",
       "discoveredVods": [
         {
-          "url": "https://www.youtube.com/watch?v=4Kp4OL04gxI",
-          "title": "PRX Primmie & PRX Something FINALLY Duo in APAC Ranked!",
+          "url": "https://www.youtube.com/watch?v=fQ-5X-e5TAU",
+          "title": "14 MINUTES OF SOMETHING'S INSANE AIM! - PRX something [APAC]",
           "platform": "YouTube"
         }
       ],
-      "lastScanFinishedAt": "2026-12-18T22:25:41.930672+00:00",
+      "lastScanFinishedAt": "2026-12-19T21:40:45.361437+00:00",
       "lastAutomaticRun": {
         "status": "error",
-        "finishedAt": "2026-12-18T22:25:41.930672+00:00",
+        "finishedAt": "2026-12-19T21:40:45.361437+00:00",
         "videosFound": 1,
         "videosExamined": 1
       }
     }
   },
-  "lastAutomaticPublishAt": "2026-12-19T12:50:03.018419+00:00"
+  "lastAutomaticPublishAt": "2026-12-19T21:40:45.361437+00:00"
 }
