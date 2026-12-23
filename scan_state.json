@@ -129,5 +129,10 @@
     "scanned_at": "2026-12-22T23:32:03.578550+00:00",
     "status": "error",
     "revision": "latest-vod-priority-v2"
+  },
+  "something|https://www.youtube.com/watch?v=50W3j1IE3KU": {
+    "scanned_at": "2026-12-23T23:30:05.526625+00:00",
+    "status": "error",
+    "revision": "latest-vod-priority-v2"
   }
 }

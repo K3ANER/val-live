@@ -137,8 +137,8 @@
     "something": {
       "checkedAt": null,
       "vod": {
-        "url": "https://www.youtube.com/watch?v=RLwC7BlcwoA",
-        "title": "DOMINATING Ranked with a NEW Mouse - PRX something [APAC] #MatchMVP",
+        "url": "https://www.youtube.com/watch?v=50W3j1IE3KU",
+        "title": "BEST HIGH SENS PLAYER!!  - PRX something [APAC] #MatchMVP",
         "publishedAt": null
       },
       "weapons": {},
@@ -156,22 +156,22 @@
         "status": "error",
         "message": "공개 다시보기 접근 또는 영상 해석 실패"
       },
-      "discoveredAt": "2026-12-22T23:32:03.578550+00:00",
+      "discoveredAt": "2026-12-23T23:30:05.526625+00:00",
       "discoveredVods": [
         {
-          "url": "https://www.youtube.com/watch?v=RLwC7BlcwoA",
-          "title": "DOMINATING Ranked with a NEW Mouse - PRX something [APAC] #MatchMVP",
+          "url": "https://www.youtube.com/watch?v=50W3j1IE3KU",
+          "title": "BEST HIGH SENS PLAYER!!  - PRX something [APAC] #MatchMVP",
           "platform": "YouTube"
         }
       ],
-      "lastScanFinishedAt": "2026-12-22T23:32:14.900587+00:00",
+      "lastScanFinishedAt": "2026-12-23T23:30:15.780867+00:00",
       "lastAutomaticRun": {
         "status": "error",
-        "finishedAt": "2026-12-22T23:32:14.900587+00:00",
+        "finishedAt": "2026-12-23T23:30:15.780867+00:00",
         "videosFound": 1,
         "videosExamined": 1
       }
     }
   },
-  "lastAutomaticPublishAt": "2026-12-23T14:19:02.482283+00:00"
+  "lastAutomaticPublishAt": "2026-12-23T23:30:15.780867+00:00"
 }
