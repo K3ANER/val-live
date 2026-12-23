@@ -1,5 +1,24 @@
 [
   {
+    "player": "aspas",
+    "url": "https://www.youtube.com/watch?v=YrKn96TPoaM",
+    "title": "FUT aspas  | JOGANDO RANKEDS NO BRASIL!!!  |  @aspaszin socials",
+    "scanned_at": "2026-12-23T06:31:15.844185+00:00",
+    "status": "error",
+    "candidates": [],
+    "collection_seen": false,
+    "valorant_seen": false,
+    "frames_sampled": 0,
+    "skipped_non_valorant_segments": 0,
+    "analysis_mode": "fast_valorant_only",
+    "probe_interval_seconds": 24,
+    "detail_interval_seconds": 4,
+    "errors": [
+      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable, android:unavailable)",
+      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable)"
+    ]
+  },
+  {
     "player": "something",
     "url": "https://www.youtube.com/watch?v=RLwC7BlcwoA",
     "title": "DOMINATING Ranked with a NEW Mouse - PRX something [APAC] #MatchMVP",
@@ -1580,28 +1599,6 @@
     "detail_interval_seconds": 4,
     "errors": [
       "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable, android:unavailable)",
-      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable)"
-    ]
-  },
-  {
-    "player": "t3xture",
-    "url": "https://www.youtube.com/watch?v=ncLFtjkW9k8",
-    "title": "마스크 뒤에 숨겨진 광대",
-    "scanned_at": "2026-11-02T13:47:53.050075+00:00",
-    "status": "error",
-    "candidates": [],
-    "collection_seen": false,
-    "valorant_seen": false,
-    "frames_sampled": 0,
-    "skipped_non_valorant_segments": 0,
-    "analysis_mode": "fast_valorant_only",
-    "probe_interval_seconds": 24,
-    "detail_interval_seconds": 4,
-    "errors": [
-      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable, android:unavailable)",
-      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable)",
-      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable)",
-      "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable)",
       "유튜브 구간 추출 실패(시도: android:unavailable, web_safari:unavailable, default:unavailable)"
     ]
   }
