@@ -137,8 +137,8 @@
     "something": {
       "checkedAt": null,
       "vod": {
-        "url": "https://www.youtube.com/watch?v=50W3j1IE3KU",
-        "title": "BEST HIGH SENS PLAYER!!  - PRX something [APAC] #MatchMVP",
+        "url": "https://www.youtube.com/watch?v=wpRge6_MC0g",
+        "title": "PRX something on Jett | 27 Kills, 58% HS, Destroying a London Ranked Lobby",
         "publishedAt": null
       },
       "weapons": {},
@@ -156,22 +156,22 @@
         "status": "error",
         "message": "공개 다시보기 접근 또는 영상 해석 실패"
       },
-      "discoveredAt": "2026-12-23T23:30:05.526625+00:00",
+      "discoveredAt": "2026-12-24T19:14:28.900458+00:00",
       "discoveredVods": [
         {
-          "url": "https://www.youtube.com/watch?v=50W3j1IE3KU",
-          "title": "BEST HIGH SENS PLAYER!!  - PRX something [APAC] #MatchMVP",
+          "url": "https://www.youtube.com/watch?v=wpRge6_MC0g",
+          "title": "PRX something on Jett | 27 Kills, 58% HS, Destroying a London Ranked Lobby",
           "platform": "YouTube"
         }
       ],
-      "lastScanFinishedAt": "2026-12-23T23:30:15.780867+00:00",
+      "lastScanFinishedAt": "2026-12-24T19:15:42.467957+00:00",
       "lastAutomaticRun": {
         "status": "error",
-        "finishedAt": "2026-12-23T23:30:15.780867+00:00",
+        "finishedAt": "2026-12-24T19:15:42.467957+00:00",
         "videosFound": 1,
         "videosExamined": 1
       }
     }
   },
-  "lastAutomaticPublishAt": "2026-12-24T06:41:59.991361+00:00"
+  "lastAutomaticPublishAt": "2026-12-24T19:15:42.467957+00:00"
 }
