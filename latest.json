@@ -137,8 +137,8 @@
     "something": {
       "checkedAt": null,
       "vod": {
-        "url": "https://www.youtube.com/watch?v=wpRge6_MC0g",
-        "title": "PRX something on Jett | 27 Kills, 58% HS, Destroying a London Ranked Lobby",
+        "url": "https://www.youtube.com/watch?v=fQ-5X-e5TAU",
+        "title": "14 MINUTES OF SOMETHING'S INSANE AIM! - PRX something [APAC]",
         "publishedAt": null
       },
       "weapons": {},
@@ -156,22 +156,22 @@
         "status": "error",
         "message": "공개 다시보기 접근 또는 영상 해석 실패"
       },
-      "discoveredAt": "2026-12-29T20:27:41.588903+00:00",
+      "discoveredAt": "2026-12-30T23:44:44.716155+00:00",
       "discoveredVods": [
         {
-          "url": "https://www.youtube.com/watch?v=wpRge6_MC0g",
-          "title": "PRX something on Jett | 27 Kills, 58% HS, Destroying a London Ranked Lobby",
+          "url": "https://www.youtube.com/watch?v=fQ-5X-e5TAU",
+          "title": "14 MINUTES OF SOMETHING'S INSANE AIM! - PRX something [APAC]",
           "platform": "YouTube"
         }
       ],
-      "lastScanFinishedAt": "2026-12-29T20:27:52.097571+00:00",
+      "lastScanFinishedAt": "2026-12-30T23:46:55.495756+00:00",
       "lastAutomaticRun": {
         "status": "error",
-        "finishedAt": "2026-12-29T20:27:52.097571+00:00",
+        "finishedAt": "2026-12-30T23:46:55.495756+00:00",
         "videosFound": 1,
         "videosExamined": 1
       }
     }
   },
-  "lastAutomaticPublishAt": "2026-12-30T07:13:37.259652+00:00"
+  "lastAutomaticPublishAt": "2026-12-30T23:46:55.495756+00:00"
 }
