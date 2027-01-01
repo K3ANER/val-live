@@ -137,8 +137,8 @@
     "something": {
       "checkedAt": null,
       "vod": {
-        "url": "https://www.youtube.com/watch?v=jXzIo33hkcg",
-        "title": "Ready for the Masters London! - PRX something [EU] #MatchMVP",
+        "url": "https://www.youtube.com/watch?v=fQ-5X-e5TAU",
+        "title": "14 MINUTES OF SOMETHING'S INSANE AIM! - PRX something [APAC]",
         "publishedAt": null
       },
       "weapons": {},
@@ -156,22 +156,22 @@
         "status": "error",
         "message": "공개 다시보기 접근 또는 영상 해석 실패"
       },
-      "discoveredAt": "2026-12-31T20:12:06.599942+00:00",
+      "discoveredAt": "2027-01-01T20:28:27.007972+00:00",
       "discoveredVods": [
         {
-          "url": "https://www.youtube.com/watch?v=jXzIo33hkcg",
-          "title": "Ready for the Masters London! - PRX something [EU] #MatchMVP",
+          "url": "https://www.youtube.com/watch?v=fQ-5X-e5TAU",
+          "title": "14 MINUTES OF SOMETHING'S INSANE AIM! - PRX something [APAC]",
           "platform": "YouTube"
         }
       ],
-      "lastScanFinishedAt": "2026-12-31T20:12:17.971828+00:00",
+      "lastScanFinishedAt": "2027-01-01T20:28:38.706682+00:00",
       "lastAutomaticRun": {
         "status": "error",
-        "finishedAt": "2026-12-31T20:12:17.971828+00:00",
+        "finishedAt": "2027-01-01T20:28:38.706682+00:00",
         "videosFound": 1,
         "videosExamined": 1
       }
     }
   },
-  "lastAutomaticPublishAt": "2027-01-01T07:37:21.127520+00:00"
+  "lastAutomaticPublishAt": "2027-01-01T20:28:38.706682+00:00"
 }
