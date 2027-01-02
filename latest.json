@@ -111,14 +111,14 @@
         }
       ],
       "sourceCheck": {
-        "status": "error",
-        "message": "공개 다시보기 접근 또는 영상 해석 실패"
+        "status": "already_checked",
+        "message": "새로운 공개 다시보기 없음 · 이전 검증 결과 유지"
       },
       "candidateVideo": {
         "url": "https://www.youtube.com/watch?v=_KtO6nNeeEQ",
         "title": "ASPAS É IMPARÁVEL DE JETT"
       },
-      "discoveredAt": "2027-01-01T07:37:12.063586+00:00",
+      "discoveredAt": "2027-01-02T07:04:26.791815+00:00",
       "discoveredVods": [
         {
           "url": "https://www.youtube.com/watch?v=YrKn96TPoaM",
@@ -126,12 +126,12 @@
           "platform": "YouTube"
         }
       ],
-      "lastScanFinishedAt": "2027-01-01T07:37:21.127520+00:00",
+      "lastScanFinishedAt": "2027-01-02T07:04:27.500352+00:00",
       "lastAutomaticRun": {
-        "status": "error",
-        "finishedAt": "2027-01-01T07:37:21.127520+00:00",
+        "status": "no_new_vod",
+        "finishedAt": "2027-01-02T07:04:27.500352+00:00",
         "videosFound": 1,
-        "videosExamined": 1
+        "videosExamined": 0
       }
     },
     "something": {
@@ -173,5 +173,5 @@
       }
     }
   },
-  "lastAutomaticPublishAt": "2027-01-01T20:28:38.706682+00:00"
+  "lastAutomaticPublishAt": "2027-01-02T07:04:27.500352+00:00"
 }
